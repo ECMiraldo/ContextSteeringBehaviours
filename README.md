@@ -39,7 +39,15 @@ To use this in your own project without cloning the repository:
 2. Open your project in Unity 6. It needs the **Input System** and **TextMesh Pro** (part of the Unity UI package), plus **URP** for the demo's rendering.
 3. Choose **Assets > Import Package > Custom Package** and select the file.
 4. In **Project Settings > Physics 2D**, turn off **Queries Start In Colliders**. A package can't carry project settings, and with this on, each agent's rays hit its own collider and it barely moves.
-5. Check your layers. The included assets use layer 7 for walls and layer 9 for agents. To use others, change the layers on your objects and the masks on the detector and `SteeringData` assets. Separation only reacts to objects on the agent's own layer.
+5. Check your layers. The included assets use these numbers, and a package can't carry layer names, so name them in **Project Settings > Tags and Layers** if they're free:
+
+   | Layer | Used for |
+   | --- | --- |
+   | 7 | Walls |
+   | 8 | Player |
+   | 9 | Agents |
+
+   To use others, change the layers on your objects and the masks on the detector and `SteeringData` assets. Keep the target's layer out of the detector's mask, or agents will treat it as an obstacle. Separation only reacts to objects on the agent's own layer.
 
 You can then open the demo scene, or go to [Setting up an agent](#setting-up-an-agent).
 

@@ -17,3 +17,6 @@ MonoBehaviour:
   <Detectors>k__BackingField:
   - {fileID: 11400000, guid: e50f7309654f08846ab21c5b0942421f, type: 2}
   <detectionDistance>k__BackingField: 7.3
+  <whatAreWalls>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 128

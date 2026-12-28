@@ -28,3 +28,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 320
   <detectionDistance>k__BackingField: 5.5
+  <whatAreWalls>k__BackingField:
+    serializedVersion: 2
+    m_Bits: 128

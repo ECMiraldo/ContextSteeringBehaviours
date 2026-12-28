@@ -130,6 +130,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Archer (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.383422
@@ -204,6 +208,10 @@ PrefabInstance:
     - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_Name
       value: Archer (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -280,6 +288,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Archer (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.538975
@@ -344,6 +356,10 @@ PrefabInstance:
     - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_Name
       value: Chaser (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -419,6 +435,10 @@ PrefabInstance:
     - target: {fileID: 3816475721561411103, guid: eef443caef4a00249aa112e1c87d503a, type: 3}
       propertyPath: m_Name
       value: Runner
+      objectReference: {fileID: 0}
+    - target: {fileID: 3816475721561411103, guid: eef443caef4a00249aa112e1c87d503a, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4365740892473836890, guid: eef443caef4a00249aa112e1c87d503a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -633,6 +653,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chaser (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.3620658
@@ -693,6 +717,10 @@ PrefabInstance:
     - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_Name
       value: Chaser (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1881,7 +1909,7 @@ GameObject:
   - component: {fileID: 725449930}
   - component: {fileID: 725449929}
   - component: {fileID: 725449928}
-  m_Layer: 7
+  m_Layer: 6
   m_Name: Walls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4482,6 +4510,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chaser (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.0707245
@@ -4632,6 +4664,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Archer (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.697606
@@ -4696,6 +4732,10 @@ PrefabInstance:
     - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_Name
       value: Chaser (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5043,6 +5083,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chaser
       objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.7155757
@@ -5099,6 +5143,10 @@ PrefabInstance:
     - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_Name
       value: Archer (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5215,6 +5263,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Skirmisher
       objectReference: {fileID: 0}
+    - target: {fileID: 6499139392468156701, guid: 2dd53ef0af4fa17449f8fc0bb7095489, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 8612127693187128471, guid: 2dd53ef0af4fa17449f8fc0bb7095489, type: 3}
       propertyPath: desire
       value: 
@@ -5239,6 +5291,10 @@ PrefabInstance:
     - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_Name
       value: Chaser (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7187853825200237139, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 7755340103888724246, guid: 360aced811f215e4a85bb7716f1efec9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5342,6 +5398,10 @@ PrefabInstance:
     - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_Name
       value: Archer
+      objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5947,6 +6007,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Archer (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.580688
@@ -6021,6 +6085,10 @@ PrefabInstance:
     - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_Name
       value: Archer (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1415177320538833251, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
+      propertyPath: m_Layer
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2000541627679427110, guid: 2dbfd22a1d99d2645aae3e6fba59abc2, type: 3}
       propertyPath: m_LocalPosition.x
