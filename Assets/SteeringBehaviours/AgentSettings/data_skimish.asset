@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c23d1704f4a4734b940c20c86a1fc90, type: 3}
+  m_Name: data_skimish
+  m_EditorClassIdentifier: 
+  <resolution>k__BackingField: 24
+  <contextSolver>k__BackingField: {fileID: 11400000, guid: 84b20ce49ff45de43b9fb3ba95268e1a, type: 2}
+  <Detectors>k__BackingField:
+  - {fileID: 11400000, guid: e50f7309654f08846ab21c5b0942421f, type: 2}
+  <detectionDistance>k__BackingField: 7.3
