@@ -4,17 +4,21 @@ Context steering for 2D agents in Unity 6, with a small playable demo.
 
 This project was inspired by the work of Craig Reynolds on boids: https://www.red3d.com/cwr/boids/ 
 
-Classic steering adds up one force per behaviour, so opposing forces can cancel out and leave an agent stuck or walking into a wall. With context steering, each behaviour scores a ring of directions around the agent instead. The scores are combined, the danger in each direction is subtracted, and the agent moves towards what is left.
+In times where AI was culturally speaking only science fiction, we could use the term to refer to anything that made computers resemble some sort of natural behavior: Procedural Generation is great at creating terrains, maps and assets; We studied dijkstra algorithm to sort out pathfinding; We built state machines to account for changes in state... well... all of that was taught to me as being AI. I had no idea what machine learning was and that was the time I started fiddling with context behaviors, as part of a great course in university. I must have built this at least 5 times, always turning it into a mess, so this time I decided to keep it very simple - It is bare-bones, but it works. You could be like me and dream of reusing the behaviors for multiple units and adding ECS and burst compiling the detections(make it go brrrr), and maybe one day i'll try doing that again, for now, this can be a fun package to add to a game and get it off ground. 
+
 
 ## Play the demo at https://ecmiraldo.itch.io/context-steering-behaviors
 
 
-## Running the demo
+## Getting this project
+Either clone this repo or download [`SteeringBehaviourPackage.unitypackage`](SteeringBehaviourPackage.unitypackage) and add to your project.
 
-1. Clone the repository and open it with Unity **6000.0.19f1**.
-2. If Unity offers to import **TMP Essentials**, accept. The UI text needs them.
-3. Open `Assets/SteeringBehaviours/Scenes/SampleScene.unity` and press Play.
+**DISCLAIMER if you go with the package: **
+- In **Project Settings > Physics 2D**, turn off **Queries Start In Colliders**.
+- Check the layers set on the scriptable objects, the demo uses 3 layers - Walls / Enemies / Player. And some units detect enemies as well in order to separate.
 
+
+## Controls
 | Input | Action |
 | --- | --- |
 | WASD | Move |
@@ -31,34 +35,14 @@ Use the buttons in the top left corner to spawn units. **Show agent info** draws
 | Archer | Keeps its distance and shoots arrows | `KeepDistanceSolver` |
 | Runner | Only runs away. Catch it for a point | `FleeSolver` |
 
-## Importing just the package
-
-To use this in your own project without cloning the repository:
-
-1. Download [`SteeringBehaviourPackage.unitypackage`](SteeringBehaviourPackage.unitypackage). It contains the framework and the whole demo.
-2. Open your project in Unity 6. It needs the **Input System** and **TextMesh Pro** (part of the Unity UI package), plus **URP** for the demo's rendering.
-3. Choose **Assets > Import Package > Custom Package** and select the file.
-4. In **Project Settings > Physics 2D**, turn off **Queries Start In Colliders**. A package can't carry project settings, and with this on, each agent's rays hit its own collider and it barely moves.
-5. Check your layers. The included assets use these numbers, and a package can't carry layer names, so name them in **Project Settings > Tags and Layers** if they're free:
-
-   | Layer | Used for |
-   | --- | --- |
-   | 7 | Walls |
-   | 8 | Player |
-   | 9 | Agents |
-
-   To use others, change the layers on your objects and the masks on the detector and `SteeringData` assets. Keep the target's layer out of the detector's mask, or agents will treat it as an obstacle. Separation only reacts to objects on the agent's own layer.
-
-You can then open the demo scene, or go to [Setting up an agent](#setting-up-an-agent).
-
 ## How it works
 
-On every `FixedUpdate`, a unit that has noticed its target goes through these steps:
+On every `FixedUpdate`(just to not run it every update, but it only relies on physics for collisions), a unit that has noticed its target goes through these steps:
 
-1. **Detect.** Detectors cast a ray in each direction and record what it hit, how far away, and a danger value. The closer the hit, the higher the danger.
-2. **Score.** The solver picks the behaviours to run and their weights. Each behaviour gives every direction an interest score from 0 to 1.
-3. **Solve.** For each direction, the value is the weighted sum of the interest minus the danger. Negative values are ignored.
-4. **Move.** The directions are added up, scaled by their value, and clamped to a length of 1. A weak interest gives a slow drift instead of a full-speed run.
+1. **Detect.** Detectors cast a ray in each direction and record what it hit, how far away, and a danger value. The closer the hit, the higher the danger. -> Used to detect walls and other enemies but may be used for more.
+2. **Score.** The solver picks the behaviours to run and their weights. Each behaviour gives every direction an interest score from 0 to 1. -> This is where you customize units, you tune the weights of each behavior.
+3. **Solve.** For each direction, the value is the weighted sum of the interest minus the danger. Negative values are ignored. 
+4. **Move.** The directions are added up, scaled by their value, and clamped to a length of 1. Allowing the unit to move 360 degrees instead of locked to a direction.
 
 ### Behaviours
 
@@ -76,16 +60,20 @@ Detour works with `DetourState`, which remembers which way round the wall the ag
 
 The framework is in `Assets/SteeringBehaviours/Scripts/SteeringBehaviours`.
 
+
+`UnitContext`, one folder up, provides an example of how you might use it on one of your projects. is the demo's unit: it runs the agent and handles movement, aggro and attacks.
+
 | Class | Role |
 | --- | --- |
-| `CSAgent2D` | Holds an agent's target, settings and context map |
-| `SteeringData` | Settings asset: number of directions, detection distance, detectors, solver and wall layers |
+| `CSAgent2D` | Holds an agent's target, settings and context map. Can be queried to figure out the agent's desired direction |
+| `SteeringData` | Settings asset: number of directions(resolution), detection distance, detectors.. The agent's state |
 | `ContextDetector2D` | Base class for detectors, which fill in hits and danger |
 | `SteeringBehaviour2D` | Base class for behaviours, which score directions |
 | `SteeringContextSolver` | Base class for solvers, which choose behaviours and weights |
 | `AgentDebugOverlay` | Draws the agent info in the Game view and in builds |
 
-`UnitContext`, one folder up, is the demo's unit: it runs the agent and handles movement, aggro and attacks.
+Pretty much, the detector is used to gather context, then a solver applies its calculation based on it's own behaviors and weights.
+
 
 ## Setting up an agent
 
